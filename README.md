@@ -82,9 +82,3 @@ MIT — see [`LICENSE`](LICENSE).
 ## Security
 
 This repo is documentation-only; agents plus the separate **GInstall CLI** introduce real execution risk (tokens, untrusted repos, hostile `package.json` scripts). See [`SECURITY.md`](SECURITY.md).
-
----
-
-## Publish checklist
-
-See [`GITHUB-UPLOAD.md`](GITHUB-UPLOAD.md) before pushing to GitHub.
