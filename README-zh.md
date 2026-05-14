@@ -82,9 +82,3 @@ MIT — 见 [`LICENSE`](LICENSE)。
 ## 安全说明
 
 本仓库仅为文档与清单；实际执行依赖独立的 **GInstall CLI** 与 Agent 权限，存在令牌泄露、不可信仓库与恶意脚本等风险。请参阅 [`SECURITY.md`](SECURITY.md)（内含中文摘要）。
-
----
-
-## 发布前检查
-
-推送至 GitHub 前请参阅 [`GITHUB-UPLOAD.md`](GITHUB-UPLOAD.md)。
